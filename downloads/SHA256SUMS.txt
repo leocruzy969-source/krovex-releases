@@ -1,0 +1,3 @@
+28d85a61af8a099c4b0d0b1395b3859a9a9da2849e2da778d61eba63d4e03675  Krovex-Client.jar
+59e21e32d54a2d0f1307ac832e5040a3d6bc967bcf7a93a6a92cd1f0b3d3f7df  Krovex-Launcher-Setup.exe
+74523fc55bb7f5fb691165d366e31890c194ac330924bd2f06509d745ed13ce9  Krovex-Launcher.jar
