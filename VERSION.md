@@ -1,6 +1,6 @@
 # Current versions
 
-- Mod: Krovex Client 0.1.102 (Minecraft 1.21.11, Fabric): downloads/Krovex-Client.jar (the same file the launcher bundles)
-- Launcher: Krovex Launcher 0.1.102 (Windows installer, mod bundled): downloads/Krovex-Launcher-Setup.exe
+- Mod: Krovex Client 0.1.105 (Minecraft 1.21.11, Fabric): downloads/Krovex-Client.jar (the same file the launcher bundles)
+- Launcher: Krovex Launcher 0.1.105 (Windows installer, mod bundled): downloads/Krovex-Launcher-Setup.exe
 
 Last pushed: 2026-12-01
